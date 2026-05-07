@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Людмила Фадеева</title>
+    <style>
+      :root {
+        --bg: #070b14;
+        --white: #ffffff;
+        --teal: #2dd4bf;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: var(--bg);
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .card {
+        width: min(680px, 92vw);
+        text-align: center;
+      }
+
+      .name {
+        margin: 0;
+        color: #ec4899;
+        font-size: clamp(34px, 7vw, 64px);
+        font-weight: 700;
+        line-height: 1.1;
+      }
+
+      .line {
+        width: min(360px, 60%);
+        height: 4px;
+        margin: 18px auto 0;
+        border-radius: 999px;
+        background: var(--teal);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1 class="name">Людмила Фадеева</h1>
+      <div class="line" aria-hidden="true"></div>
+    </main>
+  </body>
+</html>
